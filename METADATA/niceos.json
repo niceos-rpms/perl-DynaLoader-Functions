@@ -1,0 +1,110 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-dynaloader-functions:perl-dynaloader-functions:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "coreutils",
+      "findutils",
+      "make",
+      "perl",
+      "perl(Module::Build)",
+      "perl(Test::More)",
+      "perl-devel"
+    ],
+    "Requires": [
+      "coreutils",
+      "perl(Carp)",
+      "perl(DynaLoader)",
+      "perl(ExtUtils::CBuilder)",
+      "perl(File::Spec)",
+      "perl(Test::Harness)",
+      "perl-DynaLoader-Functions = 0.004-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-DynaLoader-Functions@0.004-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "63b13ab06055702de9b4f1d72e48830359d6f417591214017a518b7add2699a1",
+  "metadata_format": 2,
+  "package_dir": "perl-DynaLoader-Functions",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-DynaLoader-Functions.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "DynaLoader-Functions-0.004.tar.gz",
+        "gost12": "da74f1408c3f1d9b9eb4ecd7bd6202eff84fabdcc0d0a9ea4e24a3559e76a9aa",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "DynaLoader-Functions-0.004.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/Z/ZE/ZEFRAM/DynaLoader-Functions-0.004.tar.gz",
+        "sha256": "5e8e424671a0b2f1d9dff30e5f99087e7555880eb5d79a328b31f4cd4992983d",
+        "size": 10349,
+        "token": "https://cpan.metacpan.org/authors/id/Z/ZE/ZEFRAM/DynaLoader-Functions-0.004.tar.gz",
+        "wanted": "DynaLoader-Functions-0.004.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.004-1",
+    "gost12": "7af8f50b3b3251e31c6a5be21d3c32f72b73e41b6f7d33110ed5634c6ff86f00",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-DynaLoader-Functions",
+    "preprocessed_sha256": "bbd34f458c98fdae50ac34a94bbb7e11dc72513ae7e12db3387078e4fbea4120",
+    "release": "1",
+    "sha256": "32a5024a05877266bc639e1b1c6434e958b063e80c8a0269297d34cb8fab460d",
+    "summary": "Deconstructed dynamic C library loading",
+    "url": "https://metacpan.org/release/DynaLoader-Functions",
+    "version": "0.004"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}

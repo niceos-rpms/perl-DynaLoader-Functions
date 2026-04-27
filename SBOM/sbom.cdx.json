@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/DynaLoader-Functions"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-DynaLoader-Functions",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-DynaLoader-Functions"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.004-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "32a5024a05877266bc639e1b1c6434e958b063e80c8a0269297d34cb8fab460d"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "63b13ab06055702de9b4f1d72e48830359d6f417591214017a518b7add2699a1"
+        }
+      ],
+      "purl": "pkg:rpm/perl-DynaLoader-Functions@0.004-1",
+      "type": "library",
+      "version": "0.004-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5e8e424671a0b2f1d9dff30e5f99087e7555880eb5d79a328b31f4cd4992983d"
+        }
+      ],
+      "name": "DynaLoader-Functions-0.004.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/Z/ZE/ZEFRAM/DynaLoader-Functions-0.004.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "DynaLoader-Functions-0.004.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/DynaLoader-Functions"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-DynaLoader-Functions",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-DynaLoader-Functions"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.004-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "32a5024a05877266bc639e1b1c6434e958b063e80c8a0269297d34cb8fab460d"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "63b13ab06055702de9b4f1d72e48830359d6f417591214017a518b7add2699a1"
+        }
+      ],
+      "purl": "pkg:rpm/perl-DynaLoader-Functions@0.004-1",
+      "type": "library",
+      "version": "0.004-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
